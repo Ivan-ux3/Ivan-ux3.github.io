@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivan Francisco (Chico) Santos da Silva | Portfólio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 40px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0ea5e9;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 10px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background-color: #334155;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        .skills span {
+            display: inline-block;
+            background-color: #334155;
+            padding: 8px 12px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e293b;
+            margin-top: 40px;
+            color: #94a3b8;
+        }
+
+        a.contact-link {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        a.contact-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ivan Francisco (Chico) Santos da Silva</h1>
+    <p>Estudante de Engenharia de Software | Desenvolvedor em formação | Python | Segurança da Informação | Banco de Dados | Desenvolvimento Web</p>
+    <a href="#projetos" class="btn">Ver Projetos</a>
+</header>
+
+<section>
+    <h2>Sobre mim</h2>
+    <p>
+        Sou estudante de Engenharia de Software com interesse em desenvolvimento backend,
+        banco de dados e segurança da informação.
+        Busco oportunidades de estágio para aplicar meus conhecimentos em projetos reais,
+        contribuir com soluções bem estruturadas e evoluir tecnicamente em ambientes colaborativos.
+    </p>
+</section>
+
+<section>
+    <h2>Habilidades</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>HTML & CSS</span>
+        <span>Lógica de Programação</span>
+        <span>PostgreSQL</span>
+        <span>Segurança da Informação</span>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>CUT! - Plataforma de Streaming e Rede Social</h3>
+            <p>
+                Plataforma web full stack que integra streaming de filmes e séries com elementos de rede social. 
+                Usuários podem publicar resenhas, avaliar títulos, curtir comentários e acompanhar um feed personalizado.
+                Projeto acadêmico desenvolvido com React, Node.js/Express e Firebase Firestore.
+            </p>
+            <p><strong>Tecnologias:</strong> React, Vite, HTML5, CSS3, JavaScript, Node.js, Express, Firebase</p>
+            <a href="https://github.com/Ivan-ux3/projeto-cut" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+        </div>
+
+        <div class="card">
+            <h3>Crypto Lab - Laboratório de Criptografia Educacional</h3>
+            <p>
+                Laboratório web para aplicar diferentes métodos clássicos de criptografia em textos, 
+                com interface integrada a uma API REST. Permite aplicar múltiplas cifras em sequência 
+                e serve como projeto educacional de integração frontend/backend.
+            </p>
+            <p><strong>Tecnologias:</strong> React, JavaScript, CSS, Python, FastAPI, Pydantic, Uvicorn</p>
+            <a href="https://github.com/Ivan-ux3/crypto_lab" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+        </div>
+
+        <div class="card">
+            <h3>Projeto Senhas - Cofre de Senhas Seguro</h3>
+            <p>
+                Aplicação em Python para gerenciamento seguro de senhas, com cofre protegido por senha-mestra. 
+                Permite gerar, armazenar e consultar senhas criptografadas, além de verificar vazamentos públicos 
+                via API Have I Been Pwned. Projeto educacional demonstrando boas práticas de segurança e programação modular.
+            </p>
+            <p><strong>Tecnologias:</strong> Python 3, Git</p>
+            <a href="https://github.com/Ivan-ux3/projeto_senhas" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contato</h2>
+    <p>Email: <a href="mailto:santos.ivan.fs@gmail.com" class="contact-link">santos.ivan.fs@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/ivan-francisco-santos-da-silva-08a9ba307" target="_blank" class="contact-link">Ivan Francisco</a></p>
+</section>
+
+<footer>
+    © 2026 Ivan Francisco (Chico) Santos da Silva - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
